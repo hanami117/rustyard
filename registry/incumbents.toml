@@ -778,3 +778,8 @@ name = "dircolors"
 [[incumbent]]
 id = "systemctl"
 name = "systemctl"
+
+[[incumbent]]
+id = "skydive"
+name = "OpenAI Skydive"
+aliases = ["Skydive", "computer use agent"]
